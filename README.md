@@ -9,8 +9,7 @@
 </p>
 #Love for All
 
-💫 About Me:
-
+💫 About Me: I'm a college student interested in technology and its development. 
 🔭 I’m currently working on:
 
 🌱 3D Garden for Education – An immersive 3D learning environment built with React Three Fiber
@@ -34,7 +33,6 @@ ________________________________________________________________________________
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adrika-m/) 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_adrika_m/)  
 [![GitHub](https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codesadroid)
-[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-5423-0207)
 
 # Git Stats 📊
   
