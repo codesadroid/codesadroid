@@ -7,7 +7,6 @@
 <p align="center">
   <img src="a3y6hp.gif" alt="Demo GIF" width="00">
 </p>
-
 💫 About Me: I'm a college student interested in technology and its development. 
 
 🔭 I’m currently working on:
