@@ -13,10 +13,15 @@
 🔭 I’m currently working on:
 
 🌱 3D Garden for Education – An immersive 3D learning environment built with React Three Fiber
+
 🩸 LifeFlow – A smart blood donation system with real-time matching, Uber-style booking & SwiftUI app
+
 🎮 FearRun Game – A 3D React Three Fiber survival game with FPP/TPP switch, enemy AI & immersive gameplay
+
 🌱 I’m currently learning: React Native, OpenCV, AI Integration, and SwiftUI
+
 👯 I’m looking to collaborate on: AI, ML, EdTech, Web3, and Hackathon Projects
+
 🤝 I’m open to help with: Web & Mobile Development, Firebase, AI Features, and Game Dev (Unreal)
 
 ## **Tools and technologies**
