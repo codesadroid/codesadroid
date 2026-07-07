@@ -7,7 +7,6 @@
 <p align="center">
   <img src="a3y6hp.gif" alt="Demo GIF" width="00">
 </p>
-#Love for All
 
 💫 About Me: I'm a college student interested in technology and its development. 
 
@@ -20,7 +19,6 @@
 👯 I’m looking to collaborate on: AI, ML, EdTech, Web3, and Hackathon Projects
 🤝 I’m open to help with: Web & Mobile Development, Firebase, AI Features, and Game Dev (Unreal)
 
-🏆 Fun Fact: I’m a 7x Hackathon Winner & 13x Finalist
 ## **Tools and technologies**
 
 
