@@ -1,6 +1,10 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=codesadroid&label=Profile%20views&color=d66fdf&style=flat" alt="codesadroid" /> </p>
  <p align="center">
   <img id="github" src=https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZXRldXFpYW9hdnUxd2dvOGx0cXF2MHAwYTVlZHdzMmR2ZjFwYmhwNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xUA7b17osqXImEFJKM/giphy.gif width="600">
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=260&section=header&text=Hi%20There!%20👋&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Welcome%20to%20my%20GitHub%20Profile&descAlignY=58"/>
+</p>
  
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Bebas+Neue&size=35&duration=4000&pause=1000&color=d66fdf&background=0029FF00&width=435&lines=Adrika+Mukherjee;WebDev;)](https://git.io/typing-svg)
 
@@ -20,7 +24,7 @@
 
 🌱 I’m currently learning: React Native, OpenCV, AI Integration, and SwiftUI
 
-👯 I’m looking to collaborate on: AI, ML, EdTech, Web3, and Hackathon Projects
+👯 I’m looking to collaborate on: AI, ML, EdTech, Web Development, and Hackathon Projects
 
 🤝 I’m open to help with: Web & Mobile Development, Firebase, AI Features, and Game Dev (Unreal)
 
