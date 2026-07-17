@@ -46,14 +46,14 @@ ________________________________________________________________________________
 <table>
   <tr>
     <td>
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=codesadroid&theme=chartreuse-dark&point=bb9af7&line=bb9af7&area=true&area_color=bb9af7&hide_border=true" alt="GitHub Activity Graph"/>
+      <img src="https://github-readme-activity-graph.vercel.app/graph?username=codesadroid&theme=chartreuse-dark&point=bb9af7&line=bb9af7&area=true&area_color=8B5CF6&hide_border=true" alt="GitHub Activity Graph"/>
     </td>
   </tr>
 </table>
   <table>
     <tr>
       <td>
-        <img src="https://github-readme-streak-stats.herokuapp.com?user=codesadroid&theme=chartreuse_dark&hide_border=true" alt="GitHub Streak"/>
+        <img src="https://github-readme-streak-stats.herokuapp.com?user=codesadroid&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
       </td>
      <td>
         <img 
@@ -63,7 +63,7 @@ ________________________________________________________________________________
   </table>
   <table>
    <td>
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=codesadroid&theme=chartreuse_dark" alt="GitHub Summarry Card"/>
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=codesadroid&theme=tokyonight" alt="GitHub Summarry Card"/>
    </td>
       <td>
         <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=codesadroid&theme=tokyonight&layout=donut&hide_border=true" alt="Top Languages"/>
