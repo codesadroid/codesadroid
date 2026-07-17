@@ -1,11 +1,11 @@
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=codesadroid&label=Profile%20views&color=8B5CF6&style=flat" alt="codesadroid" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=codesadroid&label=Profile%20views&color=d66fdf&style=flat" alt="codesadroid" /> </p>
  <p align="center">
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F54,25:003B8E,50:0057D9,75:3B82F6,100:93C5FD&height=260&section=header&text=Hi%20There!%20👋&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Welcome%20to%20my%20GitHub%20Profile&descAlignY=58"/>
 </p>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Bebas+Neue&size=35&duration=4000&pause=1000&color=d66fdf&background=0029FF00&width=435&lines=Adrika+Mukherjee;WebDev;)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Bebas+Neue&size=35&duration=4000&pause=1000&color=8B5CF6&background=0029FF00&width=435&lines=Adrika+Mukherjee;WebDev;)](https://git.io/typing-svg)
 
 <p align="center">
   <img src="a3y6hp.gif" alt="Demo GIF" width="00">
