@@ -1,6 +1,5 @@
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=codesadroid&label=Profile%20views&color=d66fdf&style=flat" alt="codesadroid" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=codesadroid&label=Profile%20views&color=8B5CF6&style=flat" alt="codesadroid" /> </p>
  <p align="center">
-  <img id="github" src=https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZXRldXFpYW9hdnUxd2dvOGx0cXF2MHAwYTVlZHdzMmR2ZjFwYmhwNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xUA7b17osqXImEFJKM/giphy.gif width="600">
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F54,25:003B8E,50:0057D9,75:3B82F6,100:93C5FD&height=260&section=header&text=Hi%20There!%20👋&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Welcome%20to%20my%20GitHub%20Profile&descAlignY=58"/>
