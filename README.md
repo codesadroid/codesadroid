@@ -57,7 +57,7 @@ ________________________________________________________________________________
       </td>
      <td>
         <img 
-         src="https://github-readme-stats.vercel.app/api?username=codesadroid&theme=blue-green&show_icons=true&hide_border=true&count_private=true&hide=stars,issues&show=prs_merged,prs_merged_percentage&rank_icon=github" alt="GitHub Stats"/>
+         src="https://github-readme-stats.vercel.app/api?username=codesadroid&theme=tokyonight&show_icons=true&hide_border=true&count_private=true&hide=stars,issues&show=prs_merged,prs_merged_percentage&rank_icon=github" alt="GitHub Stats"/>
       </td>
      </tr>
   </table>
@@ -66,7 +66,7 @@ ________________________________________________________________________________
         <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=codesadroid&theme=chartreuse_dark" alt="GitHub Summarry Card"/>
    </td>
       <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=codesadroid&theme=blue-green&layout=donut&hide_border=true" alt="Top Languages"/>
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=codesadroid&theme=tokyonight&layout=donut&hide_border=true" alt="Top Languages"/>
       </td>
     
   </table>
