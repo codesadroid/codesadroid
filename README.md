@@ -13,9 +13,9 @@ Powered by coffee and music.
 <h2 align="center">✦ things I’ve been making ✦</h2>
 
 <p align="center">
-  <a href="https://github.com/codesadroid/REPO_1"><img src="card-1.svg" width="32%" alt="The Tidy Heap"></a>
+  <a href="https://github.com/codesadroid/dma-simulator"><img src="card-1.svg" width="32%" alt="The Tidy Heap"></a>
   <a href="https://github.com/codesadroid/REPO_2"><img src="card-2.svg" width="32%" alt="The Data Courier"></a>
-  <a href="https://github.com/codesadroid/REPO_3"><img src="card-3.svg" width="32%" alt="The RAM Hotel"></a>
+  <a href="https://github.com/codesadroid/study-buddy"><img src="card-3.svg" width="32%" alt="Study Buddy"></a>
 </p>
 
 <h2 align="center">✦ my bag of tricks ✦</h2>
