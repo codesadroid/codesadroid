@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Hi there, I'm Adrika!">
+  <img src="banner.svg" width="100%" alt="Hi there, I'm Adrika!">
 </p>
 
 <h2 align="center">✦ a little about me ✦</h2>
@@ -13,9 +13,9 @@ Powered by coffee and music.
 <h2 align="center">✦ things I’ve been making ✦</h2>
 
 <p align="center">
-  <a href="https://github.com/codesadroid/YOUR_REPO_1"><img src="assets/card-1.svg" width="32%" alt="The Tidy Heap"></a>
-  <a href="https://github.com/codesadroid/YOUR_REPO_2"><img src="assets/card-2.svg" width="32%" alt="The Data Courier"></a>
-  <a href="https://github.com/codesadroid/YOUR_REPO_3"><img src="assets/card-3.svg" width="32%" alt="The RAM Hotel"></a>
+  <a href="https://github.com/codesadroid/YOUR_REPO_1"><img src="card-1.svg" width="32%" alt="The Tidy Heap"></a>
+  <a href="https://github.com/codesadroid/YOUR_REPO_2"><img src="card-2.svg" width="32%" alt="The Data Courier"></a>
+  <a href="https://github.com/codesadroid/YOUR_REPO_3"><img src="card-3.svg" width="32%" alt="The RAM Hotel"></a>
 </p>
 
 <h2 align="center">✦ my bag of tricks ✦</h2>
