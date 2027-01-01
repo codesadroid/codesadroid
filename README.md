@@ -68,8 +68,7 @@ Powered by coffee and music.
 ![Debugging](https://img.shields.io/badge/Debugging-dbeafe?style=flat-square)
 ![Teamwork](https://img.shields.io/badge/Teamwork-dbeafe?style=flat-square)
 ![Documentation](https://img.shields.io/badge/Documentation-dbeafe?style=flat-square)
-![Presenting](https://img.shields.io/badge/Presenting-dbeafe?style=flat-square)
-![Curiosity](https://img.shields.io/badge/Curiosity-dbeafe?style=flat-square)
+![Presenting](https://img.shields.io/badge/Presentations-dbeafe?style=flat-square)
 
 </div>
 
