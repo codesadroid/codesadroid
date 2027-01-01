@@ -1,26 +1,25 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Hello there, I'm YOUR_NAME">
+  <img src="assets/banner.svg" width="100%" alt="Hi there, I'm Adrika!">
 </p>
 
 <h2 align="center">✦ a little about me ✦</h2>
 
 <p align="center">
-I’m a college student who writes <b>C</b> and <b>Python</b>, and I love peeking under the hood to see how computers think.<br>
-Currently building a memory allocator and garbage collector.<br>
-Powered by YOUR_FUEL.
+I’m a college student who writes code in <b>C</b> and <b>Java</b>, and I love peeking under the hood to see how computers think.<br>
+Currently building a memory allocator and a DMA simulator<br>
+Powered by coffee and music.
 </p>
 
 <h2 align="center">✦ things I’ve been making ✦</h2>
 
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_1"><img src="assets/card-1.svg" width="32%" alt="The Tidy Heap"></a>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_2"><img src="assets/card-2.svg" width="32%" alt="The Data Courier"></a>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_3"><img src="assets/card-3.svg" width="32%" alt="The RAM Hotel"></a>
+  <a href="https://github.com/codesadroid/YOUR_REPO_1"><img src="assets/card-1.svg" width="32%" alt="The Tidy Heap"></a>
+  <a href="https://github.com/codesadroid/YOUR_REPO_2"><img src="assets/card-2.svg" width="32%" alt="The Data Courier"></a>
+  <a href="https://github.com/codesadroid/YOUR_REPO_3"><img src="assets/card-3.svg" width="32%" alt="The RAM Hotel"></a>
 </p>
 
 <h2 align="center">✦ my bag of tricks ✦</h2>
 
-<!-- Delete any badge for a skill you haven't used -->
 <div align="center">
 
 **Languages**<br>
@@ -52,12 +51,10 @@ Powered by YOUR_FUEL.
 ![GCC](https://img.shields.io/badge/GCC-dbeafe?style=flat-square)
 ![GDB](https://img.shields.io/badge/GDB-dbeafe?style=flat-square)
 ![Make](https://img.shields.io/badge/Make-dbeafe?style=flat-square)
-![Jupyter](https://img.shields.io/badge/Jupyter-dbeafe?style=flat-square)
 ![Figma](https://img.shields.io/badge/Figma-dbeafe?style=flat-square)
 
 **Libraries and web**<br>
 ![Tkinter](https://img.shields.io/badge/Tkinter-ede9fe?style=flat-square)
-![threading](https://img.shields.io/badge/threading-ede9fe?style=flat-square)
 ![NumPy](https://img.shields.io/badge/NumPy-ede9fe?style=flat-square)
 ![Pandas](https://img.shields.io/badge/Pandas-ede9fe?style=flat-square)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-ede9fe?style=flat-square)
@@ -66,7 +63,7 @@ Powered by YOUR_FUEL.
 ![Flask](https://img.shields.io/badge/Flask-ede9fe?style=flat-square)
 ![MySQL](https://img.shields.io/badge/MySQL-ede9fe?style=flat-square)
 
-**Human skills**<br>
+**Others**<br>
 ![Problem solving](https://img.shields.io/badge/Problem%20solving-dbeafe?style=flat-square)
 ![Debugging](https://img.shields.io/badge/Debugging-dbeafe?style=flat-square)
 ![Teamwork](https://img.shields.io/badge/Teamwork-dbeafe?style=flat-square)
@@ -79,8 +76,8 @@ Powered by YOUR_FUEL.
 <h2 align="center">✦ send a paper plane ✦</h2>
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-a78bfa?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-93c5fd?style=for-the-badge" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/adrika-m/"><img src="https://img.shields.io/badge/LinkedIn-a78bfa?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:adrika.mukherjee07@gmail.com"><img src="https://img.shields.io/badge/Email-93c5fd?style=for-the-badge" alt="Email"></a>
   <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-a78bfa?style=for-the-badge" alt="Portfolio"></a>
 </p>
 
