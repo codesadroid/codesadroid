@@ -20,57 +20,9 @@ Powered by coffee and music.
 
 <h2 align="center">✦ my bag of tricks ✦</h2>
 
-<div align="center">
-
-**Languages**<br>
-![C](https://img.shields.io/badge/C-dbeafe?style=flat)
-![C++](https://img.shields.io/badge/C%2B%2B-dbeafe?style=flat)
-![Python](https://img.shields.io/badge/Python-dbeafe?style=flat)
-![Java](https://img.shields.io/badge/Java-dbeafe?style=flat)
-![JavaScript](https://img.shields.io/badge/JavaScript-dbeafe?style=flat)
-![SQL](https://img.shields.io/badge/SQL-dbeafe?style=flat)
-![HTML](https://img.shields.io/badge/HTML-dbeafe?style=flat)
-![CSS](https://img.shields.io/badge/CSS-dbeafe?style=flat)
-![Bash](https://img.shields.io/badge/Bash-dbeafe?style=flat)
-
-**Core CS**<br>
-![Data Structures](https://img.shields.io/badge/Data%20Structures-ede9fe?style=flat)
-![Algorithms](https://img.shields.io/badge/Algorithms-ede9fe?style=flat)
-![OOP](https://img.shields.io/badge/OOP-ede9fe?style=flat)
-![Operating Systems](https://img.shields.io/badge/Operating%20Systems-ede9fe?style=flat)
-![Computer Organization](https://img.shields.io/badge/Computer%20Organization-ede9fe?style=flat)
-![DBMS](https://img.shields.io/badge/DBMS-ede9fe?style=flat)
-![Computer Networks](https://img.shields.io/badge/Computer%20Networks-ede9fe?style=flat)
-![Memory Management](https://img.shields.io/badge/Memory%20Management-ede9fe?style=flat)
-
-**Tools**<br>
-![Git](https://img.shields.io/badge/Git-dbeafe?style=flat)
-![GitHub](https://img.shields.io/badge/GitHub-dbeafe?style=flat)
-![VS Code](https://img.shields.io/badge/VS%20Code-dbeafe?style=flat)
-![Linux](https://img.shields.io/badge/Linux-dbeafe?style=flat)
-![GCC](https://img.shields.io/badge/GCC-dbeafe?style=flat)
-![GDB](https://img.shields.io/badge/GDB-dbeafe?style=flat)
-![Make](https://img.shields.io/badge/Make-dbeafe?style=flat)
-![Figma](https://img.shields.io/badge/Figma-dbeafe?style=flat)
-
-**Libraries and web**<br>
-![Tkinter](https://img.shields.io/badge/Tkinter-ede9fe?style=flat)
-![NumPy](https://img.shields.io/badge/NumPy-ede9fe?style=flat)
-![Pandas](https://img.shields.io/badge/Pandas-ede9fe?style=flat)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-ede9fe?style=flat)
-![React](https://img.shields.io/badge/React-ede9fe?style=flat)
-![Node.js](https://img.shields.io/badge/Node.js-ede9fe?style=flat)
-![Flask](https://img.shields.io/badge/Flask-ede9fe?style=flat)
-![MySQL](https://img.shields.io/badge/MySQL-ede9fe?style=flat)
-
-**Others**<br>
-![Problem solving](https://img.shields.io/badge/Problem%20solving-dbeafe?style=flat)
-![Debugging](https://img.shields.io/badge/Debugging-dbeafe?style=flat)
-![Teamwork](https://img.shields.io/badge/Teamwork-dbeafe?style=flat)
-![Documentation](https://img.shields.io/badge/Documentation-dbeafe?style=flat)
-![Presenting](https://img.shields.io/badge/Presentations-dbeafe?style=flat)
-
-</div>
+<p align="center">
+  <img src="bag.svg" width="100%" alt="Skills: C, C++, Python, Java, JavaScript, SQL, HTML, CSS, Bash, Data Structures, Algorithms, OOP, Operating Systems, Computer Organization, DBMS, Computer Networks, Memory Management, Git, GitHub, VS Code, Linux, GCC, GDB, Make, Figma, Tkinter, NumPy, Pandas, Matplotlib, React, Node.js, Flask, MySQL, problem solving, debugging, teamwork, documentation, presentations">
+</p>
 
 <h2 align="center">✦ send a paper plane ✦</h2>
 
