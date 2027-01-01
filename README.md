@@ -23,15 +23,15 @@ Powered by coffee and music.
 <div align="center">
 
 **Languages**<br>
-![C](https://img.shields.io/badge/C-dbeafe?style=flat-square)
-![C++](https://img.shields.io/badge/C%2B%2B-dbeafe?style=flat-square)
-![Python](https://img.shields.io/badge/Python-dbeafe?style=flat-square)
-![Java](https://img.shields.io/badge/Java-dbeafe?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-dbeafe?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-dbeafe?style=flat-square)
-![HTML](https://img.shields.io/badge/HTML-dbeafe?style=flat-square)
-![CSS](https://img.shields.io/badge/CSS-dbeafe?style=flat-square)
-![Bash](https://img.shields.io/badge/Bash-dbeafe?style=flat-square)
+![C](https://img.shields.io/badge/C-dbeafe?style=flat)
+![C++](https://img.shields.io/badge/C%2B%2B-dbeafe?style=flat)
+![Python](https://img.shields.io/badge/Python-dbeafe?style=flat)
+![Java](https://img.shields.io/badge/Java-dbeafe?style=flat)
+![JavaScript](https://img.shields.io/badge/JavaScript-dbeafe?style=flat)
+![SQL](https://img.shields.io/badge/SQL-dbeafe?style=flat)
+![HTML](https://img.shields.io/badge/HTML-dbeafe?style=flat)
+![CSS](https://img.shields.io/badge/CSS-dbeafe?style=flat)
+![Bash](https://img.shields.io/badge/Bash-dbeafe?style=flat)
 
 **Core CS**<br>
 ![Data Structures](https://img.shields.io/badge/Data%20Structures-ede9fe?style=flat-square)
