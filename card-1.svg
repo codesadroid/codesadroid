@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="160" viewBox="0 0 260 160" role="img" aria-label="The Tidy Heap">
+<rect width="260" height="160" rx="22" fill="#e0f0ff"/>
+<text x="130" y="42" font-family="Fredoka,'Trebuchet MS',Verdana,sans-serif" font-size="22" fill="#3b2f73" text-anchor="middle" font-weight="600">The Tidy Heap</text><text x="130" y="77" font-family="Fredoka,'Trebuchet MS',Verdana,sans-serif" font-size="15" fill="#3b2f73" text-anchor="middle" >Memory allocator and</text><text x="130" y="99" font-family="Fredoka,'Trebuchet MS',Verdana,sans-serif" font-size="15" fill="#3b2f73" text-anchor="middle" >garbage collector</text><text x="130" y="136" font-family="Fredoka,'Trebuchet MS',Verdana,sans-serif" font-size="15" fill="#3b2f73" text-anchor="middle" font-weight="700">C</text>
+</svg>

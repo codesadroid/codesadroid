@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="250" viewBox="0 0 800 250" role="img" aria-label="Welcome banner">
+<defs><clipPath id="r"><rect width="800" height="250" rx="28"/></clipPath></defs>
+<g clip-path="url(#r)">
+<rect width="800" height="250" fill="#dbeafe"/>
+<circle cx="690" cy="62" r="34" fill="#c4b5fd"/><circle cx="706" cy="52" r="30" fill="#dbeafe"/>
+<path d="M90 50l5 13 13 5-13 5-5 13-5-13-13-5 13-5zM610 130l4 10 10 4-10 4-4 10-4-10-10-4 10-4zM190 22l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#8b5cf6"/>
+<path d="M0 215q60-50 130-15q50-55 130-10q60-45 140 0q60-40 130 0q60-50 140-5q60-30 130 10v55H0z" fill="#ede9fe"/>
+<path d="M0 235q90-40 180-5q90-40 200 0q100-40 220 0q100-35 200-5v25H0z" fill="#fbfaff"/>
+</g>
+<text x="400" y="102" font-family="Fredoka,'Trebuchet MS',Verdana,sans-serif" font-size="44" fill="#3b2f73" text-anchor="middle" font-weight="600">Hi there, I’m Adrika !</text>
+<text x="400" y="140" font-family="Fredoka,'Trebuchet MS',Verdana,sans-serif" font-size="18" fill="#3b2f73" text-anchor="middle" >college student, turning curiosity into code</text>
+<text x="400" y="164" font-family="Fredoka,'Trebuchet MS',Verdana,sans-serif" font-size="18" fill="#3b2f73" text-anchor="middle" >one little experiment at a time</text>
+</svg>
