@@ -14,7 +14,7 @@ Powered by coffee and music.
 
 <p align="center">
   <a href="https://github.com/codesadroid/dma-simulator"><img src="card-1.svg" width="32%" alt="The Tidy Heap"></a>
-  <a href="https://github.com/codesadroid/REPO_2"><img src="card-2.svg" width="32%" alt="The Data Courier"></a>
+  <a href="https://github.com/codesadroid/dma-simulator"><img src="card-2.svg" width="32%" alt="The Data Courier"></a>
   <a href="https://github.com/codesadroid/study-buddy"><img src="card-3.svg" width="32%" alt="Study Buddy"></a>
 </p>
 
