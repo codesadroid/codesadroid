@@ -13,9 +13,9 @@ Powered by coffee and music.
 <h2 align="center">✦ things I’ve been making ✦</h2>
 
 <p align="center">
-  <a href="https://github.com/codesadroid/YOUR_REPO_1"><img src="card-1.svg" width="32%" alt="The Tidy Heap"></a>
-  <a href="https://github.com/codesadroid/YOUR_REPO_2"><img src="card-2.svg" width="32%" alt="The Data Courier"></a>
-  <a href="https://github.com/codesadroid/YOUR_REPO_3"><img src="card-3.svg" width="32%" alt="The RAM Hotel"></a>
+  <a href="https://github.com/codesadroid/REPO_1"><img src="card-1.svg" width="32%" alt="The Tidy Heap"></a>
+  <a href="https://github.com/codesadroid/REPO_2"><img src="card-2.svg" width="32%" alt="The Data Courier"></a>
+  <a href="https://github.com/codesadroid/REPO_3"><img src="card-3.svg" width="32%" alt="The RAM Hotel"></a>
 </p>
 
 <h2 align="center">✦ my bag of tricks ✦</h2>
@@ -77,7 +77,7 @@ Powered by coffee and music.
 <p align="center">
   <a href="https://www.linkedin.com/in/adrika-m/"><img src="https://img.shields.io/badge/LinkedIn-a78bfa?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:adrika.mukherjee07@gmail.com"><img src="https://img.shields.io/badge/Email-93c5fd?style=for-the-badge" alt="Email"></a>
-  <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-a78bfa?style=for-the-badge" alt="Portfolio"></a>
+  <a href="PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-a78bfa?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://instagram.com/_adrika_m"><img src="https://img.shields.io/badge/Instagram-c4b5fd?style=for-the-badge" alt="Instagram"></a>
 
 
