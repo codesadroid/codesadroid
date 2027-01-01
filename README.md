@@ -79,6 +79,9 @@ Powered by coffee and music.
   <a href="https://www.linkedin.com/in/adrika-m/"><img src="https://img.shields.io/badge/LinkedIn-a78bfa?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:adrika.mukherjee07@gmail.com"><img src="https://img.shields.io/badge/Email-93c5fd?style=for-the-badge" alt="Email"></a>
   <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-a78bfa?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://instagram.com/_adrika_m"><img src="https://img.shields.io/badge/Instagram-c4b5fd?style=for-the-badge" alt="Instagram"></a>
+
+
 </p>
 
 <p align="center">☁ thanks for floating by ☁</p>
