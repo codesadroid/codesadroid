@@ -4,7 +4,7 @@
 
 <h2 align="center">✦ a little about me ✦</h2>
 
-<p align="center" style="font size:20px">
+<p align="center" style="font size:26px">
 I’m a college student who writes code in <b>C</b> and <b>Java</b>, and I love peeking under the hood to see how computers think.<br>
 Currently building a memory allocator and a DMA simulator<br>
 Powered by coffee and music.
