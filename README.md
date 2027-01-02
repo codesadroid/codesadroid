@@ -6,7 +6,7 @@
 
 <p align="center"">
 I’m a college student who writes code in <b>C</b> and <b>Java</b>, and I love peeking under the hood to see how computers think.<br>
-Currently building a memory allocator and a DMA simulator<br>
+Currently building a memory allocator and study buddy - an app for finding study partners <br>
 Powered by coffee and music.
 </p>
 
